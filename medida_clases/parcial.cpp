@@ -193,7 +193,6 @@ void genRespuestas(const std::vector<Persona>& personas) {
             out << sid << "," << dd << "," << gcalc << "," << (ok ? "1" : "0") << "\n";
         }
     }
-
     // ------------------------------------------------
     // Extra 1: Edad promedio por ciudad (desc)
     // ------------------------------------------------

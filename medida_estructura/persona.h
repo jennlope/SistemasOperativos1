@@ -47,7 +47,7 @@ inline void Persona::mostrarResumen() const {
 }
 
 // --- Helpers del parcial (edad y grupo A/B/C) ---
-[[nodiscard]] static inline std::tuple<int,int,int>
+static inline std::tuple<int,int,int>
 parse_dd_mm_aaaa(const std::string& ddmmyyyy) {
     int d=0,m=0,y=0;
     const size_t p1 = ddmmyyyy.find('/');
@@ -61,7 +61,7 @@ parse_dd_mm_aaaa(const std::string& ddmmyyyy) {
     return {y,m,d};
 }
 
-[[nodiscard]] static inline int
+static inline int
 edad_en_anios(const std::string& ddmmyyyy) {
     // Fecha de corte fija del proyecto:
     constexpr int Y=2025, M=8, D=14;
@@ -72,7 +72,7 @@ edad_en_anios(const std::string& ddmmyyyy) {
     return e;
 }
 
-[[nodiscard]] static inline char
+static inline char
 grupo_abc_por_id(std::string id) {
     // Limpieza básica (por si viene con espacios/CRLF)
     while (!id.empty() && (id.back()==' '||id.back()=='\r'||id.back()=='\n'||id.back()=='\t')) id.pop_back();

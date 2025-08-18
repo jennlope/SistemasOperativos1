@@ -183,14 +183,19 @@ int main() {
                 if (modo == 1) {
                     // Versión por valores
                     genRespuestas(*personas);        // <-- tu función existente
+                    double tiempo_busqueda = monitor.detener_tiempo();
+                    long memoria_busqueda = monitor.obtener_memoria() - memoria_inicio;
                 } else {
                     // Versión por punteros SIN new/delete: apuntamos a los existentes
                     std::vector<Persona*> ptrs;
                     ptrs.reserve(personas->size());
                     for (auto& p : *personas) ptrs.push_back(&p);
                     genRespuestas_ptr(ptrs);         // <-- tu función existente versión punteros
+                    double tiempo_busqueda = monitor.detener_tiempo();
+                    long memoria_busqueda = monitor.obtener_memoria() - memoria_inicio;
                 }
                 // medir tiempo/memoria con tu Monitor como ya lo haces
+                
                 break;
             }
 
