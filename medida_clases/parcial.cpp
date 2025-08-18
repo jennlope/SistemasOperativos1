@@ -197,18 +197,26 @@ void genRespuestas(const std::vector<Persona>& personas) {
     // Extra 1: Edad promedio por ciudad (desc)
     // ------------------------------------------------
     {
+        // Mapa/diccionario para acumular suma de edades y cantidad de personas por ciudad
         std::unordered_map<std::string, std::pair<long long,int>> edadCiudad;
+        // Recorremos todas las personas
         for (const auto& p : personas) {
-            const int edad = Persona::edad_en_anios(p.getFechaNacimiento());
-            auto& e = edadCiudad[p.getCiudadNacimiento()];
-            e.first += edad; e.second++;
+            const int edad = Persona::edad_en_anios(p.getFechaNacimiento());// calcular edad
+            auto& e = edadCiudad[p.getCiudadNacimiento()];// referencia a la ciudad
+            e.first += edad;// acumulamos la suma de edades
+            e.second++;// aumentamos el contador de personas
         }
+         // Vector para guardar los promedios de edad por ciudad
         std::vector<std::pair<std::string,double>> promedios;
-        promedios.reserve(edadCiudad.size());
+        promedios.reserve(edadCiudad.size());// reservar espacio en memoria
+
+        // Calcular promedio = suma de edades / número de personas
         for (auto& kv : edadCiudad)
             promedios.push_back({kv.first, (double)kv.second.first / kv.second.second});
+        // Ordenar de mayor a menor según el promed
         std::sort(promedios.begin(), promedios.end(),
                   [](auto& a, auto& b){ return a.second > b.second; });
+        // Guardar resultados en CSV
         std::ofstream out("results/edad_promedio_ciudad.csv");
         out << "ciudad,edad_promedio\n";
         for (auto& kv : promedios) out << kv.first << "," << kv.second << "\n";
@@ -218,14 +226,19 @@ void genRespuestas(const std::vector<Persona>& personas) {
     // Extra 2: Top 5 ciudades con más declarantes
     // ------------------------------------------------
     {
+        // Mapa/Diccionario para contar cuántos declarantes hay por ciudad
         std::unordered_map<std::string,long long> declPorCiudad;
+         // Recorremos todas las personas
         for (const auto& p : personas)
-            if (p.getDeclaranteRenta()) declPorCiudad[p.getCiudadNacimiento()]++;
+            if (p.getDeclaranteRenta()) declPorCiudad[p.getCiudadNacimiento()]++;// solo contar si es declarante
+         // Convertimos en un vector para poder ordenar
         std::vector<std::pair<std::string,long long>> lista(declPorCiudad.begin(), declPorCiudad.end());
         std::sort(lista.begin(), lista.end(),
                   [](auto& a, auto& b){ return a.second > b.second; });
+        // Ordenar de mayor a menor según la cantidad de declarantes
         std::ofstream out("results/top5_declarantes.csv");
         out << "ciudad,declarantes\n";
+        // Guardar los resultados en un CSV (solo los 5 primeros)
         for (size_t i=0; i<lista.size() && i<5; ++i)
             out << lista[i].first << "," << lista[i].second << "\n";
     }
@@ -234,12 +247,16 @@ void genRespuestas(const std::vector<Persona>& personas) {
     // Extra 3: Persona con mayor deuda
     // ------------------------------------------------
     {
+        // Variables para guardar la deuda máxima y el índice de esa persona
         double maxDeuda = -1; size_t idxMaxDeuda = 0;
-        for (size_t i=0; i<personas.size(); ++i) {
+        // Buscar en todas las personas
+        for (size_t i=0; i<personas.size(); ++i) {   
             const double d = personas[i].getDeudas();
-            if (d > maxDeuda) { maxDeuda = d; idxMaxDeuda = i; }
+            if (d > maxDeuda) { maxDeuda = d; idxMaxDeuda = i; }// si encontramos una deuda mayor// actualizamos el valor máximo// guardamos la posición de la persona
         }
+        // Obtenemos la persona con mayor deuda
         const Persona& pmax = personas[idxMaxDeuda];
+        // Guardamos la información en CSV
         std::ofstream out("results/max_deuda.csv");
         out << "id,nombre,ciudad,deuda\n";
         out << pmax.getId() << ","
@@ -248,6 +265,7 @@ void genRespuestas(const std::vector<Persona>& personas) {
             << maxDeuda << "\n";
     }
 
+    // Mensaje de confirmación en consola
     std::cout << "✔ CSVs del parcial escritos en ./results/ (clases/valores)\n";
 }
 
