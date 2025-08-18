@@ -1,21 +1,22 @@
-ciudad,id,nombre,edad
-Bucaramanga,1000001792,James Torres Pérez,65
-Santa Marta,1000000742,Camila Suárez Martínez,65
-Manizales,1000000405,Ricardo Castro Vargas,65
-Medellín,1000000260,Óscar González Díaz,65
-Barranquilla,1000000696,Ana Ramírez Suárez,65
-Cartagena,1000000756,Jorge Moreno Vargas,65
-Armenia,1000000721,Andrés Díaz Moreno,65
-Pereira,1000000011,Camila Gómez Ramírez,65
-Sincelejo,1000002103,José García Díaz,65
-Cúcuta,1000000794,José Rodríguez Vargas,65
-Montería,1000000199,Santiago Álvarez González,65
-Popayán,1000001893,Edison Suárez Ruiz,65
-Tunja,1000003230,Valentina Vargas Torres,65
-Neiva,1000002537,Jorge Gómez Martínez,65
-Valledupar,1000000127,Fernanda Rodríguez Gómez,65
-Villavicencio,1000000910,Luisa Ramírez Vargas,65
-Pasto,1000000519,Daniela Rodríguez Valencia,65
-Cali,1000001855,Gertridis Valencia Gómez,65
-Ibagué,1000000141,Daniela Álvarez Pérez,65
-Bogotá,1000000076,Nestor Torres Gómez,65
+scope,ciudad,id,nombre,edad
+pais,,1000000163,Camila Torres Martínez,65
+ciudad,Barranquilla,1000000416,Lucía Gómez Muñoz,65
+ciudad,Cartagena,1000001466,Paula Vargas Suárez,65
+ciudad,Villavicencio,1000000221,David Pérez Moreno,65
+ciudad,Valledupar,1000000997,Carlos Torres Valencia,65
+ciudad,Pasto,1000000623,Ricardo Martínez Ramírez,65
+ciudad,Neiva,1000001037,Daniel García Álvarez,65
+ciudad,Sincelejo,1000000900,Alejandro Valencia González,65
+ciudad,Cúcuta,1000000468,Sofía Sánchez González,65
+ciudad,Bucaramanga,1000000853,Daniela Martínez Muñoz,65
+ciudad,Montería,1000002281,Fernando Torres Romero,65
+ciudad,Medellín,1000000595,Lucía Martínez Díaz,65
+ciudad,Santa Marta,1000001760,James González Álvarez,65
+ciudad,Popayán,1000000163,Camila Torres Martínez,65
+ciudad,Tunja,1000000269,Claudia González Valencia,65
+ciudad,Manizales,1000000413,José Vargas Gómez,65
+ciudad,Armenia,1000003375,Daniel Álvarez Álvarez,65
+ciudad,Pereira,1000002082,Alejandro Romero Romero,65
+ciudad,Ibagué,1000000371,Carmen Gómez Rojas,65
+ciudad,Cali,1000001748,Jorge Ruiz Ramírez,65
+ciudad,Bogotá,1000001079,Ana Suárez Castro,65

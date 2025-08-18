@@ -1,0 +1,25 @@
+scope,ciudad,grupo,id,nombre,patrimonio
+pais,,,1000800965,Camila Moreno García,1.99999e+09
+ciudad,Medellín,,1000284154,Santiago Pérez Suárez,1.99986e+09
+ciudad,Manizales,,1000549935,Carolina García Pérez,1.99998e+09
+ciudad,Montería,,1000874452,Daniela Gómez Vargas,1.99981e+09
+ciudad,Santa Marta,,1000132104,Camila García Gómez,1.99995e+09
+ciudad,Cartagena,,1000844268,Lina González Díaz,1.99999e+09
+ciudad,Popayán,,1000821457,Andrea Martínez López,1.99998e+09
+ciudad,Tunja,,1000342389,Diana Valencia Martínez,1.99995e+09
+ciudad,Sincelejo,,1000890434,Claudia Vargas Valencia,1.99999e+09
+ciudad,Cúcuta,,1000663232,Nelly Rojas Moreno,1.99997e+09
+ciudad,Ibagué,,1000940508,Jorge Sánchez Gómez,1.99996e+09
+ciudad,Bogotá,,1000113307,Isabel Gómez Vargas,1.99991e+09
+ciudad,Cali,,1000655165,Alejandra Romero Sánchez,1.99998e+09
+ciudad,Valledupar,,1000021847,Ximena Ramírez Valencia,1.99997e+09
+ciudad,Pasto,,1000984911,Diana Moreno López,1.99993e+09
+ciudad,Neiva,,1000956636,Lucía Rojas Gómez,1.99999e+09
+ciudad,Villavicencio,,1000982849,Ricardo Romero Rojas,1.99999e+09
+ciudad,Barranquilla,,1000800965,Camila Moreno García,1.99999e+09
+ciudad,Armenia,,1000968040,Sofia Castro Gómez,1.99991e+09
+ciudad,Pereira,,1000055601,Lucía Ruiz Álvarez,1.99986e+09
+ciudad,Bucaramanga,,1000250792,Camila Sánchez Romero,1.99999e+09
+grupo,,A,1000890434,Claudia Vargas Valencia,1.99999e+09
+grupo,,B,1000800965,Camila Moreno García,1.99999e+09
+grupo,,C,1000250792,Camila Sánchez Romero,1.99999e+09
