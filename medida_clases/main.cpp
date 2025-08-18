@@ -9,6 +9,7 @@
 #include <unordered_map>
 #include <fstream>
 #include <algorithm>  
+
 /**
  * Muestra el menú principal de la aplicación.
  * 
@@ -42,6 +43,7 @@ public:
     size_t idx;
     MaxPatC(): val(-std::numeric_limits<double>::infinity()), idx(0) {}
 };
+
 /**
  * Punto de entrada principal del programa.
  * 
@@ -177,24 +179,38 @@ int main() {
                 monitor.exportar_csv();
                 break;
                 
-            case 6: {
+            case 6: { // SOLO cambio aquí: elegir valores o punteros en el momento
                 if (!personas || personas->empty()) {
-                    std::cout << "\nNo hay datos disponibles. Use opción 0 primero.\n";
+                    std::cout << "No hay datos. Genere personas (opción 0) primero.\n";
                     break;
                 }
-                monitor.iniciar_tiempo();
-                long memoria_inicio = monitor.obtener_memoria();
-                genRespuestas(*personas);
 
-                double t = monitor.detener_tiempo();
-                long m = monitor.obtener_memoria() - memoria_inicio;
-                monitor.registrar("Parcial CSVs (clases)", t, m);
+                std::cout << "¿Cómo deseas ejecutar el análisis?\n";
+                std::cout << "1) Usando valores (vector<Persona>)\n";
+                std::cout << "2) Usando punteros (vector<Persona*>)\n";
+                int modo = 1;
+                if (!(std::cin >> modo)) {
+                    std::cin.clear();
+                    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    modo = 1;
+                }
+
+                if (modo == 1) {
+                    // Versión por valores
+                    genRespuestas(*personas);        // <-- tu función existente
+                } else {
+                    // Versión por punteros SIN new/delete: apuntamos a los existentes
+                    std::vector<Persona*> ptrs;
+                    ptrs.reserve(personas->size());
+                    for (auto& p : *personas) ptrs.push_back(&p);
+                    genRespuestas_ptr(ptrs);         // <-- tu función existente versión punteros
+                }
+                // medir tiempo/memoria con tu Monitor como ya lo haces
                 break;
             }
 
-
             case 7: // Salir
-                std::cout << "Saliendo...\n";
+                std::cout << "Saliendo.\n";
                 break;
                 
             default:

@@ -151,7 +151,29 @@ int main() {
                     std::cout << "\nNo hay datos disponibles. Use opción 0 primero.\n";
                     break;
                 }
-                genRespuestas(*personas);
+
+                // >>>>>> ÚNICO CAMBIO: elegir valores o punteros en el momento
+                std::cout << "¿Cómo deseas ejecutar el análisis?\n";
+                std::cout << "1) Usando valores (vector<Persona>)\n";
+                std::cout << "2) Usando punteros (vector<Persona*>)\n";
+                int modo = 1;
+                if (!(std::cin >> modo)) {
+                    std::cin.clear();
+                    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    modo = 1;
+                }
+
+                if (modo == 1) {
+                    genRespuestas(*personas);
+                } else {
+                    // Construimos un vector de punteros a los elementos existentes (sin new/delete)
+                    std::vector<Persona*> ptrs;
+                    ptrs.reserve(personas->size());
+                    for (auto& p : *personas) ptrs.push_back(&p);
+                    genRespuestas_ptr(ptrs);
+                }
+                // <<<<<< FIN CAMBIO
+
                 double tiempo = monitor.detener_tiempo();
                 long memoria  = monitor.obtener_memoria() - memoria_inicio;
                 monitor.registrar("Parcial CSVs (estructura)", tiempo, memoria);
