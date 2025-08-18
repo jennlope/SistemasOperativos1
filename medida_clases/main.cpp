@@ -30,20 +30,6 @@ void mostrarMenu() {
     std::cout << "\nSeleccione una opción: ";
 }
 
-class MaxLongevC {
-public:
-    int edad;
-    size_t idx;
-    MaxLongevC(): edad(-1), idx(0) {}
-};
-
-class MaxPatC {
-public:
-    double val;
-    size_t idx;
-    MaxPatC(): val(-std::numeric_limits<double>::infinity()), idx(0) {}
-};
-
 /**
  * Punto de entrada principal del programa.
  * 
@@ -184,7 +170,6 @@ int main() {
                     std::cout << "No hay datos. Genere personas (opción 0) primero.\n";
                     break;
                 }
-
                 std::cout << "¿Cómo deseas ejecutar el análisis?\n";
                 std::cout << "1) Usando valores (vector<Persona>)\n";
                 std::cout << "2) Usando punteros (vector<Persona*>)\n";

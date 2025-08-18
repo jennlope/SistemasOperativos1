@@ -1,22 +1,22 @@
 scope,ciudad,id,nombre,edad
-pais,,1000000008,Isabel Suárez Sánchez,65
-ciudad,Montería,1000000743,Sofía Muñoz Vargas,65
-ciudad,Medellín,1000000754,Fernanda Suárez Valencia,65
-ciudad,Popayán,1000000249,Diego Suárez Martínez,65
-ciudad,Tunja,1000000671,Nestor Vargas Martínez,63
-ciudad,Pereira,1000000578,Laura Sánchez Díaz,64
-ciudad,Armenia,1000000240,José Torres González,62
-ciudad,Bucaramanga,1000000526,Camila Castro Ramírez,64
-ciudad,Cali,1000000682,Carolina Vargas Gómez,65
-ciudad,Ibagué,1000000032,Luis Gómez Romero,64
-ciudad,Bogotá,1000000621,Ricardo Pérez Vargas,64
-ciudad,Sincelejo,1000000085,Sofía Díaz Sánchez,62
-ciudad,Cúcuta,1000000065,Carmen Romero Vargas,63
-ciudad,Barranquilla,1000000008,Isabel Suárez Sánchez,65
-ciudad,Manizales,1000000543,Paula Gómez Gómez,61
-ciudad,Cartagena,1000000459,Fernando Moreno Rodríguez,65
-ciudad,Valledupar,1000000363,Luis Romero García,64
-ciudad,Villavicencio,1000000027,Juan Valencia Gómez,64
-ciudad,Neiva,1000000628,Juan Torres Valencia,63
-ciudad,Pasto,1000000087,María López Rojas,65
-ciudad,Santa Marta,1000000254,Fernanda López Martínez,64
+pais,,1000000002,Juan Díaz Torres,65
+ciudad,Bucaramanga,1000002434,Carolina Pérez Ramírez,65
+ciudad,Montería,1000000634,Carlos Rojas González,65
+ciudad,Tunja,1000001187,Fernanda Suárez Gómez,65
+ciudad,Popayán,1000000022,Claudia Vargas Rojas,65
+ciudad,Barranquilla,1000000328,Ricardo Suárez Gómez,65
+ciudad,Armenia,1000000318,Claudia Martínez Martínez,65
+ciudad,Pereira,1000001595,Luis González Suárez,65
+ciudad,Manizales,1000002804,Diego Rodríguez González,65
+ciudad,Cali,1000000306,Carlos García Rojas,65
+ciudad,Bogotá,1000006482,Fernando Castro Gómez,65
+ciudad,Ibagué,1000002309,José Rojas López,65
+ciudad,Cartagena,1000000137,Patricia Gómez Sánchez,65
+ciudad,Sincelejo,1000000002,Juan Díaz Torres,65
+ciudad,Cúcuta,1000000599,Gertridis Pérez Castro,65
+ciudad,Valledupar,1000002104,Miguel Valencia López,65
+ciudad,Pasto,1000000979,Daniela Castro Martínez,65
+ciudad,Villavicencio,1000000006,Claudia Pérez Álvarez,65
+ciudad,Neiva,1000000912,Carlos Gómez Moreno,65
+ciudad,Medellín,1000002728,Camila Ruiz López,65
+ciudad,Santa Marta,1000000690,Camila Sánchez Díaz,65

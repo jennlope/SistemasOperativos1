@@ -87,14 +87,13 @@ edad_en_anios(const std::string& ddmmyyyy) {
     constexpr int Y=2025, M=8, D=14;
     auto [y,m,d] = parse_dd_mm_aaaa(ddmmyyyy);
     int e = Y - y;
-    if (m==0 || d==0) return e; // si vino mal formateada, mejor “aprox”
+    if (m==0 || d==0) return e;
     if (M < m || (M==m && D < d)) e--;
     return e;
 }
 
 [[nodiscard]] static inline char
 grupo_abc_por_id(std::string id) {
-    // Limpieza básica (por si viene con espacios/CRLF)
     while (!id.empty() && (id.back()==' '||id.back()=='\r'||id.back()=='\n'||id.back()=='\t')) id.pop_back();
     if (id.size() < 2) return 'A';
     const char c1 = id[id.size()-2];
