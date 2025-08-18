@@ -1,0 +1,25 @@
+scope,ciudad,grupo,id,nombre,patrimonio
+pais,,,1000634500,Carmen Castro Martínez,2e+09
+ciudad,Medellín,,1000109345,Fernanda Álvarez Castro,1.99994e+09
+ciudad,Cartagena,,1000794404,Carlos Muñoz Torres,1.99992e+09
+ciudad,Santa Marta,,1000454509,James Vargas Sánchez,2e+09
+ciudad,Bucaramanga,,1000918209,Juan Castro Rojas,1.99997e+09
+ciudad,Cali,,1000634500,Carmen Castro Martínez,2e+09
+ciudad,Bogotá,,1000228094,Laura Muñoz Díaz,2e+09
+ciudad,Ibagué,,1000659136,Luisa Muñoz Ruiz,1.99999e+09
+ciudad,Barranquilla,,1000942725,Laura Vargas Vargas,1.99996e+09
+ciudad,Manizales,,1000831771,Luisa Rojas Romero,1.99992e+09
+ciudad,Sincelejo,,1000209909,Laura Vargas Romero,1.99995e+09
+ciudad,Cúcuta,,1000652927,Trinidad Torres Sánchez,1.99998e+09
+ciudad,Pereira,,1000354858,José Valencia Álvarez,1.99991e+09
+ciudad,Armenia,,1000066408,Rafael Muñoz Álvarez,1.99998e+09
+ciudad,Montería,,1000848908,Valentina Díaz Suárez,1.99989e+09
+ciudad,Popayán,,1000758489,Luisa González Suárez,1.99997e+09
+ciudad,Tunja,,1000758785,María Muñoz Pérez,1.99997e+09
+ciudad,Neiva,,1000558836,Carolina Díaz Moreno,1.99995e+09
+ciudad,Valledupar,,1000645571,Carolina Valencia Álvarez,1.99998e+09
+ciudad,Pasto,,1000306520,Ricardo García Sánchez,1.99992e+09
+ciudad,Villavicencio,,1000879282,Juana Vargas Ruiz,1.99999e+09
+grupo,,A,1000634500,Carmen Castro Martínez,2e+09
+grupo,,B,1000338869,Lucía Pérez Rojas,1.99998e+09
+grupo,,C,1000228094,Laura Muñoz Díaz,2e+09

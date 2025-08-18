@@ -105,7 +105,6 @@ grupo_abc_por_id(std::string id) {
     if (dd < 80) return 'B';
     return 'C';
 }
-
 };
 
 #endif // PERSONA_H
