@@ -36,8 +36,7 @@ void genRespuestas(const std::vector<Persona>& personas) {
         return;
     }
 
-    MaxLongevC maxPaisLongev;
-    MaxPatC    maxPaisPat;
+    // (Eliminado todo lo de 'país')
     std::unordered_map<std::string, MaxLongevC> maxLongevXCiudad;
     std::unordered_map<std::string, MaxPatC>    maxPatXCiudad;
     MaxPatC maxPatGrupo[3]; // 0:A 1:B 2:C
@@ -51,12 +50,8 @@ void genRespuestas(const std::vector<Persona>& personas) {
         const int  gi   = (g=='A'?0:(g=='B'?1:2));
         cntGrupo[gi]++;
 
-        if (edad > maxPaisLongev.edad) { maxPaisLongev.edad = edad; maxPaisLongev.idx = i; }
-
         auto& mlc = maxLongevXCiudad[p.getCiudadNacimiento()];
         if (edad > mlc.edad) { mlc.edad = edad; mlc.idx = i; }
-
-        if (p.getPatrimonio() > maxPaisPat.val) { maxPaisPat.val = p.getPatrimonio(); maxPaisPat.idx = i; }
 
         auto& mpc = maxPatXCiudad[p.getCiudadNacimiento()];
         if (p.getPatrimonio() > mpc.val) { mpc.val = p.getPatrimonio(); mpc.idx = i; }
@@ -68,48 +63,46 @@ void genRespuestas(const std::vector<Persona>& personas) {
     (void)system("mkdir -p results");
 
     // -------------------------
-    // 1) Longevidad (CSV)
+    // 1) Longevidad (CSV) — solo por ciudad
     // -------------------------
     {
         std::ofstream out("results/resumen_longevidad.csv");
-        out << "scope,ciudad,id,nombre,edad\n";
-        const Persona& pmax = personas[maxPaisLongev.idx];
-        out << "pais,," << pmax.getId() << ","
-            << (pmax.getNombre() + std::string(" ") + pmax.getApellido()) << ","
-            << maxPaisLongev.edad << "\n";
+        out << "ciudad,id,nombre,edad\n";
         for (auto& kv : maxLongevXCiudad) {
             const std::string& ciudad = kv.first;
             const MaxLongevC& mx = kv.second;
             const Persona& pc = personas[mx.idx];
-            out << "ciudad," << ciudad << "," << pc.getId() << ","
+            out << ciudad << ","
+                << pc.getId() << ","
                 << (pc.getNombre() + std::string(" ") + pc.getApellido()) << ","
                 << mx.edad << "\n";
         }
     }
 
     // -------------------------
-    // 2) Patrimonio (CSV)
+    // 2) Patrimonio (CSV) — por ciudad y por grupo (A/B/C)
     // -------------------------
     {
         std::ofstream out("results/resumen_patrimonio.csv");
-        out << "scope,ciudad,grupo,id,nombre,patrimonio\n";
-        const Persona& pmax = personas[maxPaisPat.idx];
-        out << "pais,,," << pmax.getId() << ","
-            << (pmax.getNombre() + std::string(" ") + pmax.getApellido()) << ","
-            << maxPaisPat.val << "\n";
+        out << "tipo,ciudad,grupo,id,nombre,patrimonio\n";
+        // Ciudades
         for (auto& kv : maxPatXCiudad) {
             const std::string& ciudad = kv.first;
             const MaxPatC& mx = kv.second;
             const Persona& pc = personas[mx.idx];
-            out << "ciudad," << ciudad << ",," << pc.getId() << ","
+            out << "ciudad," << ciudad << ",,"
+                << pc.getId() << ","
                 << (pc.getNombre() + std::string(" ") + pc.getApellido()) << ","
                 << mx.val << "\n";
         }
+        // Grupos
         const char gch[3] = {'A','B','C'};
         for (int k=0; k<3; ++k) {
             if (maxPatGrupo[k].val == -std::numeric_limits<double>::infinity()) continue;
             const Persona& pg = personas[maxPatGrupo[k].idx];
-            out << "grupo,," << gch[k] << "," << pg.getId() << ","
+            out << "grupo,,"
+                << gch[k] << ","
+                << pg.getId() << ","
                 << (pg.getNombre() + std::string(" ") + pg.getApellido()) << ","
                 << maxPatGrupo[k].val << "\n";
         }
@@ -268,8 +261,7 @@ void genRespuestas_ptr(const std::vector<Persona*>& personas) {
         return;
     }
 
-    MaxLongevC maxPaisLongev;
-    MaxPatC    maxPaisPat;
+    // (Eliminado todo lo de 'país')
     std::unordered_map<std::string, MaxLongevC> maxLongevXCiudad;
     std::unordered_map<std::string, MaxPatC>    maxPatXCiudad;
     MaxPatC maxPatGrupo[3]; // 0:A 1:B 2:C
@@ -283,12 +275,8 @@ void genRespuestas_ptr(const std::vector<Persona*>& personas) {
         const int  gi   = (g=='A'?0:(g=='B'?1:2));
         cntGrupo[gi]++;
 
-        if (edad > maxPaisLongev.edad) { maxPaisLongev.edad = edad; maxPaisLongev.idx = i; }
-
         auto& mlc = maxLongevXCiudad[p->getCiudadNacimiento()];
         if (edad > mlc.edad) { mlc.edad = edad; mlc.idx = i; }
-
-        if (p->getPatrimonio() > maxPaisPat.val) { maxPaisPat.val = p->getPatrimonio(); maxPaisPat.idx = i; }
 
         auto& mpc = maxPatXCiudad[p->getCiudadNacimiento()];
         if (p->getPatrimonio() > mpc.val) { mpc.val = p->getPatrimonio(); mpc.idx = i; }
@@ -300,48 +288,46 @@ void genRespuestas_ptr(const std::vector<Persona*>& personas) {
     (void)system("mkdir -p results");
 
     // -------------------------
-    // 1) Longevidad (CSV)
+    // 1) Longevidad (CSV) — solo por ciudad
     // -------------------------
     {
         std::ofstream out("results/resumen_longevidad.csv");
-        out << "scope,ciudad,id,nombre,edad\n";
-        const Persona* pmax = personas[maxPaisLongev.idx];
-        out << "pais,," << pmax->getId() << ","
-            << (pmax->getNombre() + std::string(" ") + pmax->getApellido()) << ","
-            << maxPaisLongev.edad << "\n";
+        out << "ciudad,id,nombre,edad\n";
         for (auto& kv : maxLongevXCiudad) {
             const std::string& ciudad = kv.first;
             const MaxLongevC& mx = kv.second;
             const Persona* pc = personas[mx.idx];
-            out << "ciudad," << ciudad << "," << pc->getId() << ","
+            out << ciudad << ","
+                << pc->getId() << ","
                 << (pc->getNombre() + std::string(" ") + pc->getApellido()) << ","
                 << mx.edad << "\n";
         }
     }
 
     // -------------------------
-    // 2) Patrimonio (CSV)
+    // 2) Patrimonio (CSV) — por ciudad y por grupo (A/B/C)
     // -------------------------
     {
         std::ofstream out("results/resumen_patrimonio.csv");
-        out << "scope,ciudad,grupo,id,nombre,patrimonio\n";
-        const Persona* pmax = personas[maxPaisPat.idx];
-        out << "pais,,," << pmax->getId() << ","
-            << (pmax->getNombre() + std::string(" ") + pmax->getApellido()) << ","
-            << maxPaisPat.val << "\n";
+        out << "tipo,ciudad,grupo,id,nombre,patrimonio\n";
+        // Ciudades
         for (auto& kv : maxPatXCiudad) {
             const std::string& ciudad = kv.first;
             const MaxPatC& mx = kv.second;
             const Persona* pc = personas[mx.idx];
-            out << "ciudad," << ciudad << ",," << pc->getId() << ","
+            out << "ciudad," << ciudad << ",,"
+                << pc->getId() << ","
                 << (pc->getNombre() + std::string(" ") + pc->getApellido()) << ","
                 << mx.val << "\n";
         }
+        // Grupos
         const char gch[3] = {'A','B','C'};
         for (int k=0; k<3; ++k) {
             if (maxPatGrupo[k].val == -std::numeric_limits<double>::infinity()) continue;
             const Persona* pg = personas[maxPatGrupo[k].idx];
-            out << "grupo,," << gch[k] << "," << pg->getId() << ","
+            out << "grupo,,"
+                << gch[k] << ","
+                << pg->getId() << ","
                 << (pg->getNombre() + std::string(" ") + pg->getApellido()) << ","
                 << maxPatGrupo[k].val << "\n";
         }

@@ -1,22 +1,21 @@
-scope,ciudad,id,nombre,edad
-pais,,1000000002,Juan Díaz Torres,65
-ciudad,Bucaramanga,1000002434,Carolina Pérez Ramírez,65
-ciudad,Montería,1000000634,Carlos Rojas González,65
-ciudad,Tunja,1000001187,Fernanda Suárez Gómez,65
-ciudad,Popayán,1000000022,Claudia Vargas Rojas,65
-ciudad,Barranquilla,1000000328,Ricardo Suárez Gómez,65
-ciudad,Armenia,1000000318,Claudia Martínez Martínez,65
-ciudad,Pereira,1000001595,Luis González Suárez,65
-ciudad,Manizales,1000002804,Diego Rodríguez González,65
-ciudad,Cali,1000000306,Carlos García Rojas,65
-ciudad,Bogotá,1000006482,Fernando Castro Gómez,65
-ciudad,Ibagué,1000002309,José Rojas López,65
-ciudad,Cartagena,1000000137,Patricia Gómez Sánchez,65
-ciudad,Sincelejo,1000000002,Juan Díaz Torres,65
-ciudad,Cúcuta,1000000599,Gertridis Pérez Castro,65
-ciudad,Valledupar,1000002104,Miguel Valencia López,65
-ciudad,Pasto,1000000979,Daniela Castro Martínez,65
-ciudad,Villavicencio,1000000006,Claudia Pérez Álvarez,65
-ciudad,Neiva,1000000912,Carlos Gómez Moreno,65
-ciudad,Medellín,1000002728,Camila Ruiz López,65
-ciudad,Santa Marta,1000000690,Camila Sánchez Díaz,65
+ciudad,id,nombre,edad
+Popayán,1000002013,Rafael Castro Vargas,65
+Tunja,1000000660,María Ramírez Ramírez,65
+Manizales,1000001630,Edison Ramírez González,65
+Barranquilla,1000002040,Paula López Rodríguez,65
+Neiva,1000002467,Martín Pérez Romero,65
+Villavicencio,1000001038,Miguel Sánchez Vargas,65
+Pasto,1000000771,James Romero Pérez,65
+Valledupar,1000002497,Carmen Vargas Moreno,65
+Cúcuta,1000002059,Pedro Díaz Valencia,65
+Sincelejo,1000000240,Gertridis Ruiz González,65
+Montería,1000005209,Carolina Muñoz Moreno,65
+Medellín,1000000330,Juan Sánchez Rojas,65
+Santa Marta,1000004695,Diego García Suárez,65
+Cartagena,1000001358,Sofía López González,65
+Bucaramanga,1000002344,Diego Ruiz Valencia,65
+Cali,1000000430,James Gómez Martínez,65
+Ibagué,1000000251,Ricardo Gómez Díaz,65
+Bogotá,1000000173,Pedro Torres Pérez,65
+Armenia,1000003900,María Díaz Suárez,65
+Pereira,1000000236,Andrea García Rojas,65

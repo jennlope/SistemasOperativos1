@@ -1,25 +1,24 @@
-scope,ciudad,grupo,id,nombre,patrimonio
-pais,,,1000024785,Carolina Rojas Díaz,2e+09
-ciudad,Bucaramanga,,1000099607,Andrea Sánchez González,1.99991e+09
-ciudad,Montería,,1000066221,Rafael Sánchez Romero,1.99929e+09
-ciudad,Tunja,,1000099787,Ricardo Álvarez Ruiz,1.99959e+09
-ciudad,Popayán,,1000065506,Edison López Valencia,1.99955e+09
-ciudad,Barranquilla,,1000083833,Paula González Pérez,1.99862e+09
-ciudad,Armenia,,1000016735,Fernanda Ruiz Martínez,1.99952e+09
-ciudad,Pereira,,1000043160,Rafael Muñoz Castro,1.99961e+09
-ciudad,Manizales,,1000026622,Laura Álvarez Rodríguez,1.99832e+09
-ciudad,Cali,,1000016483,Patricia Muñoz Ruiz,1.99987e+09
-ciudad,Bogotá,,1000033735,Felipe Martínez Valencia,1.99969e+09
-ciudad,Ibagué,,1000029952,Andrés Moreno Ramírez,1.99971e+09
-ciudad,Cartagena,,1000025196,Andrea Romero García,1.99959e+09
-ciudad,Sincelejo,,1000063459,Gertridis Ramírez Gómez,1.99936e+09
-ciudad,Cúcuta,,1000082956,Ana Díaz Ruiz,1.99998e+09
-ciudad,Valledupar,,1000061041,Edison Sánchez Ramírez,1.99984e+09
-ciudad,Pasto,,1000052059,Luisa Álvarez Valencia,1.99949e+09
-ciudad,Villavicencio,,1000024785,Carolina Rojas Díaz,2e+09
-ciudad,Neiva,,1000026930,Ana García Sánchez,1.99933e+09
-ciudad,Medellín,,1000031923,Ana Sánchez Romero,1.99972e+09
-ciudad,Santa Marta,,1000037115,Andrés Sánchez Martínez,1.99966e+09
-grupo,,A,1000099607,Andrea Sánchez González,1.99991e+09
-grupo,,B,1000082956,Ana Díaz Ruiz,1.99998e+09
-grupo,,C,1000024785,Carolina Rojas Díaz,2e+09
+tipo,ciudad,grupo,id,nombre,patrimonio
+ciudad,Popayán,,1000502160,Andrés Álvarez Torres,1.99996e+09
+ciudad,Tunja,,1000702214,Daniela Pérez González,1.99997e+09
+ciudad,Manizales,,1000449650,Sofía Castro Álvarez,1.99997e+09
+ciudad,Barranquilla,,1000029000,Sofía Torres Gómez,1.99998e+09
+ciudad,Neiva,,1000400024,Camila López Rojas,1.99997e+09
+ciudad,Villavicencio,,1000733537,Santiago Pérez Rodríguez,1.99993e+09
+ciudad,Pasto,,1000814713,Diana Pérez Gómez,1.99997e+09
+ciudad,Valledupar,,1000312213,Juan Pérez Moreno,2e+09
+ciudad,Cúcuta,,1000160703,Nestor Torres Díaz,1.99994e+09
+ciudad,Sincelejo,,1000381524,Luisa Sánchez Pérez,1.99997e+09
+ciudad,Montería,,1000700150,Rafael Ruiz Rodríguez,1.9999e+09
+ciudad,Medellín,,1000720400,Gertridis Álvarez Rojas,1.99997e+09
+ciudad,Santa Marta,,1000394146,Andrés Sánchez Muñoz,1.99993e+09
+ciudad,Cartagena,,1000832268,David Valencia Pérez,1.99996e+09
+ciudad,Bucaramanga,,1000189294,Ricardo Pérez González,1.99999e+09
+ciudad,Cali,,1000266080,Edison Pérez Sánchez,1.99997e+09
+ciudad,Ibagué,,1000289754,Laura Sánchez Díaz,1.9999e+09
+ciudad,Bogotá,,1000262178,José Martínez Romero,2e+09
+ciudad,Armenia,,1000388179,Carolina Sánchez González,1.99999e+09
+ciudad,Pereira,,1000147660,Ricardo Martínez Rodríguez,1.99999e+09
+grupo,,A,1000312213,Juan Pérez Moreno,2e+09
+grupo,,B,1000262178,José Martínez Romero,2e+09
+grupo,,C,1000189294,Ricardo Pérez González,1.99999e+09
